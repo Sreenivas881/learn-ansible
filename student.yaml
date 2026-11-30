@@ -1,0 +1,35 @@
+- first_name: "sreenivas"
+  lastName: "k"
+  dob: 1-01-01
+  # - is for list
+  addresses:
+  - type: permanent
+      doorNo:1-1234
+      streetName: Tin factory
+      city: Bangalore
+  - type: temporary
+      doorNo: 2-1234
+      streetName: Tin factory
+      city: Bangalore
+  Skills:
+    OS: Linux
+    IDE: VS code
+    CM: ansible
+
+- first_name: "sreenivas"
+  last_name: "k"
+  dob: 1-01-01
+  # - is for list
+  addresses:
+    - type: permanent
+      doorNo:1-1234
+      streetName: Tin factory
+      city: Bangalore
+    - type: temporary
+      doorNo: 2-1234
+      streetName: Tin factory
+      city: Bangalore
+    Skills:
+      OS: Linux
+      IDE: VS code
+      CM: ansible

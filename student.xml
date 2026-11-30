@@ -1,0 +1,17 @@
+<Student>
+      <firstname>sreenivas</firstname>
+      <lastname>reddy</lastname>
+      <dob>19-01-01</dob>
+      <addresses>
+        <address type="temperary">
+          <doorno> 1-234</doorno>
+          <street> Main road</street>
+          <city> Hyderabad</city>
+        </address>
+        <address type="permanent">
+          <doorno> 5678</doorno>
+          <street> 2nd main road</street>
+          <city>bangalore</city>
+        </address>
+      </addresses>
+</Student>

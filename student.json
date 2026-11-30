@@ -1,0 +1,28 @@
+{
+    "firstname": "Sreenivas",
+    "lastname": "K",
+    "dob": "19-01-01",
+    "addresses": [
+        {
+            "type": "temporary",
+            "doorno": "123",
+            "street": "MG Road",
+            "city": "Bangalore",
+            "state": "Karnataka"
+        },
+       {
+            "type": "permanent",
+            "doorno": "456",
+            "street": "Brigade Road",
+            "city": "Bangalore",
+            "state": "Karnataka"
+       }
+   ],
+   "Skills": {
+      "OS": "Linux",
+      "IDE": "VS Code",
+      "CM": "ansible"
+   }
+        
+   
+}
