@@ -9,4 +9,4 @@
   - name: print the vasr
     debug:
       msg: "Hi i am good learner{{course}} from {{trainer}}, duration is {{duration}}"
-    my_city: "New York"
+  
