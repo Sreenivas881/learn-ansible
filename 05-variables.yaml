@@ -1,0 +1,12 @@
+- name: demo on variables
+  hosts: local
+  connection: local
+  vars:
+    course: "Ansible"
+    trainer: sreenivas
+    duration: 190 hours
+  tasks:
+  - name: print the vasr
+    debug:
+      msg: "Hi i am good learner{{course}} from {{trainer}}, duration is {{duration}}"
+    my_city: "New York"
