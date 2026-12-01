@@ -5,11 +5,11 @@
 
   vars:
     packages:
-    - { name: 'httpd' state: 'present' }
-    - { name: 'nginx' state: 'absent' }
-    - { name: 'mariadb-server' state: 'absent' }
-    - { name: 'net-tools' state: 'present' }
-    - { name: 'htop' state: 'absent' }
+    - { name: 'httpd', state: 'present' }
+    - { name: 'nginx', state: 'absent' }
+    - { name: 'mariadb-server', state: 'absent' }
+    - { name: 'net-tools', state: 'present' }
+    - { name: 'htop', state: 'absent' }
 
   tasks:
     - name: install packages
