@@ -1,0 +1,22 @@
+- name: course information
+  hosts: local
+  connection: local
+  vars:
+    course: "Ansible" # string
+    trainer: sreenivas # string
+    duration: 190 # number
+    is_live_session: true # boolean
+    topics: # list
+      - ansible architecture
+      - ansible modules
+      - ansible playbooks
+      - ansible roles
+      more_details: # dictionary/map
+        trainer: sreenivas
+        months: 6
+      exact_duration_in_month: 6.5 # float
+  tasks:
+  - name: print the course information
+    debug:
+      msg: "Hi i am good learner{{course}} from {{trainer}}, duration is {{duration}} months, is live session: {{is_live_session}}, topics are {{topics}}, more details are {{more_details}}, exact duration in months is {{exact_duration_in_month}}"
+      
