@@ -1,4 +1,4 @@
-- name: Install packages
+- name: install packages
   hosts: local
   connection: local
   becomes: yes
