@@ -1,7 +1,7 @@
 - name: install packages
   hosts: local
   connection: local
-  becomes: yes
+  become: yes
   vars:
     packages:
     - httpd
