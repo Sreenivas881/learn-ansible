@@ -1,4 +1,4 @@
-- name: Install package
+- name: Install packages
   hosts: local
   connection: local
   becomes: yes
@@ -14,4 +14,4 @@
     packages:
       name: "{{ item }}"
       state: present
-    loop: packages
+    loop: "{{packages}}"
