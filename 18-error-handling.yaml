@@ -1,0 +1,7 @@
+- name: create user
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+  - name: check roboshop user exist or not
+    command: id roboshop # when there is no module then exist
