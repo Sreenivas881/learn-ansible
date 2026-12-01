@@ -5,15 +5,15 @@
 
   vars:
     packages:
-      - httpd
-      - nginx
-      - mariadb-server
-      - net-tools
-      - htop
+    - { name: 'httpd' state: 'present' }
+    - { name: 'nginx' state: 'absent' }
+    - { name: 'mariadb-server' state: 'absent' }
+    - { name: 'net-tools' state: 'present' }
+    - { name: 'htop' state: 'absent' }
 
   tasks:
     - name: install packages
       ansible.builtin.dnf:
-        name: "{{ item }}"
-        state: present
+        name: "{{ item.name }}"
+        state: "{{ item.state }}"
       loop: "{{ packages }}"
