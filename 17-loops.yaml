@@ -1,0 +1,17 @@
+- name: Install packages
+  hosts: local
+  connection: local
+  becomes: yes
+  vars:
+    packages:
+    - httpd
+    - nginx
+    - mariadb-server
+    - net-tools
+    - htop
+  tasks:
+  - name: install packages
+    packages:
+      name: "{{ item }}"
+      state: present
+    loop: packages
