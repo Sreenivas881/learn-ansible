@@ -5,3 +5,9 @@
   tasks:
   - name: check roboshop user exist or not
     command: id roboshop # when there is no module then exist
+    register: user_output
+    ignore_errors: trues
+
+  - name: print the output
+    debug:
+      msg: "{{user_output}}"
