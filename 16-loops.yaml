@@ -6,6 +6,6 @@
     debug:
       msg:"Hi {{item}}"" # item is reserved keyword
     loop:
-    - sreenivas
-    - anil
-    - rajesh
+    - Sreenivas
+    - Anil
+    - Rajesh
